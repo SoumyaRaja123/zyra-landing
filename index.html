@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Zyra — Nutrition, upgraded</title>
+	<meta name="description" content="Nutritionally balanced meals. Don’t change your meals, just upgrade them with Zyra." />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<header class="site-header">
+		<div class="container">
+			<div class="branding">Zyra</div>
+			<nav class="nav">
+				<a href="#about">About</a>
+				<a href="#signup">Signup</a>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container hero-inner">
+				<h1 class="tagline">Nutritionally balanced meals</h1>
+				<p class="subtag">Don’t change your meals, just upgrade them with Zyra.</p>
+				<div class="cta-row">
+					<a class="btn btn-dark" href="#signup">Join the waitlist</a>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="section">
+			<div class="container">
+				<h2>About</h2>
+				<p class="lead">Our story is coming soon.</p>
+				<p>We’re focused on making everyday meals nutritionally balanced without forcing a lifestyle change. Check back soon for our full story.</p>
+			</div>
+		</section>
+
+		<section id="signup" class="section section-alt">
+			<div class="container">
+				<h2>Signup</h2>
+				<p class="lead">Be first to know when Zyra launches.</p>
+
+				<form class="signup-form" onsubmit="return handleSignup(event)">
+					<label class="sr-only" for="email">Email address</label>
+					<input id="email" name="email" type="email" placeholder="you@example.com" required />
+					<button class="btn btn-dark" type="submit">Join waitlist</button>
+					<p id="signup-status" class="form-status" role="status" aria-live="polite"></p>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<small>© <span id="year"></span> Zyra</small>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
